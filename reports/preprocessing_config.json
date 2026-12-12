@@ -1,0 +1,12 @@
+{
+    "lowercase": true,
+    "remove_urls": true,
+    "remove_emails": true,
+    "remove_numbers": true,
+    "remove_special_characters": true,
+    "tokenization": true,
+    "stopwords_removal": true,
+    "stopwords_language": "english",
+    "stemming": true,
+    "stemming_algorithm": "PorterStemmer"
+}

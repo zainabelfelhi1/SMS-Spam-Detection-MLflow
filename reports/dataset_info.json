@@ -1,0 +1,20 @@
+{
+    "dataset_name": "SMS Spam Collection",
+    "original_rows": 5572,
+    "cleaned_rows": 5169,
+    "columns": [
+        "label",
+        "sms"
+    ],
+    "target_column": "label",
+    "text_column": "sms",
+    "classes": {
+        "ham": 4516,
+        "spam": 653
+    },
+    "cleaning": {
+        "duplicates_removed": 403,
+        "missing_values": 0
+    },
+    "objective": "Classify SMS messages as ham or spam"
+}

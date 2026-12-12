@@ -1,0 +1,24 @@
+
+# Environnement Python
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MLflow
+mlruns/
+mlflow.db
+mlflow.db-journal
+
+# Données et fichiers volumineux
+# Garde les CSV si leur taille est acceptable
+# data/
+
+# Fichiers temporaires
+*.log
+.env
+
+# IDE
+.vscode/

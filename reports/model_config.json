@@ -1,0 +1,19 @@
+{
+    "algorithm": "LinearSVC",
+    "best_parameters": {
+        "model__C": 2,
+        "tfidf__max_features": 5000,
+        "tfidf__min_df": 1,
+        "tfidf__ngram_range": [
+            1,
+            1
+        ]
+    },
+    "cross_validation_f1": 0.9092660322570874,
+    "test_accuracy": 0.9874274661508704,
+    "test_precision": 0.9682539682539683,
+    "test_recall": 0.9312977099236641,
+    "test_f1": 0.9494163424124513,
+    "random_state": 42,
+    "test_size": 0.2
+}
